@@ -1,0 +1,7 @@
+Bash
+# 1. Descomprime encuesta-clima-listo.zip
+# 2. Entra a la carpeta
+cd encuesta-clima-repo
+
+# 3. Push (tu SSH ya está configurada)
+git push -u origin main  
